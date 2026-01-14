@@ -5,7 +5,6 @@ public class Main {
     static private final double a = 2.5;
     static private final double b = 4.3;
     static private final double c = 6.7;
-    static double value;
     static double result;
     static double income;
 
